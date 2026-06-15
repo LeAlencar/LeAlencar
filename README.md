@@ -1,50 +1,42 @@
-
-<h1 align="center"> Leandro Alencar </h1>
+<h1 align="center">Leandro Alencar</h1>
 
 <p align="center">
-~ Software Developer from São Paulo, Brazil ⚛️🌎
+  Software Engineer · São Paulo, Brazil
 </p>
 
-<div align="center">
-    <a href="https://twitter.com/intent/follow?screen_name=lealencar__">
-        <img src="https://img.shields.io/twitter/follow/lealencar__?style=social&logo=twitter"
-        alt="follow on Twitter">
-    </a>
+<p align="center">
+  <a href="https://twitter.com/intent/follow?screen_name=lealencar__">
+    <img src="https://img.shields.io/twitter/follow/lealencar__?style=social&logo=twitter" alt="Twitter" />
+  </a>
+  <a href="https://www.linkedin.com/in/alencarleandro1/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
+---
+
+Software Engineer with 4+ years of experience building full-stack web applications and backend services. Focused on TypeScript ecosystems with Go for distributed systems and high-performance services. Also doing some things using Laravel & PHP.
+
+## 🛠 Tech Stack
+
+**Frontend**
+<div>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="36" alt="TypeScript" />
+  <img src="https://cdn.simpleicons.org/react" height="36" alt="React" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="36" alt="Vue.js" />
 </div>
 
-Hey, what's up? My name is Leandro Alencar and I'm a 23yrs old software developer.
-Experience in **Full-stack development** with **TypeScript**, **React**, **GraphQL**, **Nodejs**, **React Native**, and more technologies, focusing on products aligned with user needs.
-
-<div align="left">
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img src="https://cdn.simpleicons.org/react" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/nuxt/00DC82" height="40" alt="nuxtjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="40" alt="vuejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/go/00ADD8" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/python/3776AB" height="40" alt="python logo"  />
-  
+**Backend**
+<div>
+  <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" height="36" alt="Node.js" />
+  <img src="https://cdn.simpleicons.org/laravel/FF2D20" height="36" alt="Laravel" />
+  <img src="https://cdn.simpleicons.org/php/777BB4" height="36" alt="PHP" />
+  <img src="https://cdn.simpleicons.org/go/00ADD8" height="36" alt="Go" />
 </div>
 
-###
+---
 
-  
-<br />
-<br />
+## 📫 Get in touch
 
-### 📫 How to reach me?
-- [Twitter](https://twitter.com/lealencar__) 
-- [LinkedIn](https://www.linkedin.com/in/alencarleandro1/) 
-
-
-
-[react]: https://reactjs.org/
-[node]: https://nodejs.org/
-[ts]: https://www.typescriptlang.org/
-
+- [Twitter](https://twitter.com/lealencar__)
+- [LinkedIn](https://www.linkedin.com/in/alencarleandro1/)
