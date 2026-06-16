@@ -1,42 +1,50 @@
 <h1 align="center">Leandro Alencar</h1>
 
 <p align="center">
-  Software Engineer · São Paulo, Brazil
+  Software Engineer building full-stack web apps and backend services.
 </p>
 
 <p align="center">
-  <a href="https://twitter.com/intent/follow?screen_name=lealencar__">
-    <img src="https://img.shields.io/twitter/follow/lealencar__?style=social&logo=twitter" alt="Twitter" />
+  <a href="https://github.com/LeAlencar">
+    <img src="https://img.shields.io/badge/GitHub-LeAlencar-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://twitter.com/lealencar__">
+    <img src="https://img.shields.io/badge/X-@lealencar__-000000?style=for-the-badge&logo=x&logoColor=white" alt="X profile" />
   </a>
   <a href="https://www.linkedin.com/in/alencarleandro1/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Leandro%20Alencar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+</p>
+
+<p align="center">
+  São Paulo, Brazil · TypeScript · Go · Laravel
 </p>
 
 ---
 
-Software Engineer with 4+ years of experience building full-stack web applications and backend services. Focused on TypeScript ecosystems with Go for distributed systems and high-performance services. Also doing some things using Laravel & PHP.
+I am a Software Engineer with 4+ years of experience shipping full-stack products and backend services. Most of my work is around TypeScript ecosystems, with Go for distributed systems and performance-focused services. I also build and maintain applications with Laravel and PHP.
 
-## 🛠 Tech Stack
+## Tech Stack
 
-**Frontend**
-<div>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="36" alt="TypeScript" />
-  <img src="https://cdn.simpleicons.org/react" height="36" alt="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="36" alt="Vue.js" />
-</div>
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+</p>
 
-**Backend**
-<div>
-  <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" height="36" alt="Node.js" />
-  <img src="https://cdn.simpleicons.org/laravel/FF2D20" height="36" alt="Laravel" />
-  <img src="https://cdn.simpleicons.org/php/777BB4" height="36" alt="PHP" />
-  <img src="https://cdn.simpleicons.org/go/00ADD8" height="36" alt="Go" />
-</div>
+## What I Work On
 
----
+- Full-stack web applications with modern TypeScript tooling.
+- Backend services, APIs, integrations, and distributed systems.
+- Product-minded engineering with attention to maintainability and delivery.
 
-## 📫 Get in touch
+## Contact
 
-- [Twitter](https://twitter.com/lealencar__)
-- [LinkedIn](https://www.linkedin.com/in/alencarleandro1/)
+- X: [@lealencar__](https://twitter.com/lealencar__)
+- LinkedIn: [Leandro Alencar](https://www.linkedin.com/in/alencarleandro1/)
