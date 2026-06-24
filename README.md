@@ -22,7 +22,7 @@
 
 ---
 
-I am a Software Engineer with 4+ years of experience shipping full-stack products and backend services. Most of my work is around TypeScript ecosystems, with Go for distributed systems and performance-focused services. I also build and maintain applications with Laravel and PHP.
+I am a Software Engineer with 4+ years of experience shipping full-stack products and backend services. Most of my work is around TypeScript ecosystems, currently learning Go for distributed systems and performance-focused services. I also build and maintain applications with Laravel and PHP for fun.
 
 ## Tech Stack
 
