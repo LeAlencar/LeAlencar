@@ -1,7 +1,7 @@
 <h1 align="center">Leandro Alencar</h1>
 
 <p align="center">
-  Software Engineer building full-stack web apps and backend services.
+  Senior Software Engineer at Telepatia · <a href="https://lealencar.dev/">lealencar.dev</a>
 </p>
 
 <p align="center">
@@ -22,7 +22,15 @@
 
 ---
 
-I am a Software Engineer with 4+ years of experience shipping full-stack products and backend services. Most of my work is around TypeScript ecosystems, currently learning Go and Rust for distributed systems and performance-focused services.
+I connect AI agents to hospital systems so clinicians can work inside the patient chart they already use. I write about [distributed systems](https://lealencar.dev/writing/) and build [interactive experiments](https://lealencar.dev/lab/) to show how they work.
+
+## Selected projects
+
+- [lazydb](https://github.com/LeAlencar/lazydb) — Browse PostgreSQL schemas and run queries from a terminal UI built in Go.
+- [Distributed chat](https://github.com/LeAlencar/distributed-systems-project) — Explore logical clocks, leader election and replication with TypeScript and ZeroMQ.
+- [Financial API](https://github.com/LeAlencar/financial-api) — Trade USD and BRL through a Go API backed by multiple databases.
+- [Compiler](https://github.com/LeAlencar/compiler) — Compile a small programming language to Go or Lua with a compiler written in Java.
+- [Wecommerce](https://github.com/LeAlencar/wecommerce) — Create product links and accept Pix payments with Next.js and Koa.
 
 ## Tech Stack
 
